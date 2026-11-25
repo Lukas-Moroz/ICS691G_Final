@@ -1,0 +1,19 @@
+ncbi_host_name	ncbi_species_column_name	in_study	species_scientific	species_common	species_code	foraging_guild	native_status
+Loxops caeruleirostris	Akekee	yes	Loxops caeruleirostris	ʻAkekeʻe	AKEK	Insectivore	native
+Loxops coccineus	Akepa	yes	Loxops coccineus	Hawaiʻi ʻĀkepa	AKEP	Insectivore	native
+Hemignathus munroi	Akiapolaau	yes	Hemignathus munroi	ʻAkiapōlāʻau	AKIA	Insectivore	native
+Oreomystis bairdi	Akikiki	yes	Oreomystis bairdi	ʻAkikiki	AKIK	Insectivore	native
+Loxops mana	Alawi	yes	Manucerthia mana	ʻAlawī	HCRE	Insectivore	native
+Magumma parva	Anianiau	yes	Magumma parva	ʻAnianiau	ANIA	Omnivore	native
+Himatione sanguinea	Apapane	yes	Himatione sanguinea	ʻApapane	APAP	Nectarivore	native
+Chlorodrepanis virens	Hawaii Amakihi	yes	Chlorodrepanis virens	Hawaiʻi ʻAmakihi	HAAM	Omnivore	native
+Hemignathus kauaiensis	Kauai amakihi	yes	Chlorodrepanis stejnegeri	Kauaʻi ʻAmakihi	KAAM	Omnivore	native
+Chlorodrepanis flava	Oahu amakihi	yes	Chlorodrepanis flava	Oʻahu ʻAmakihi	OAAM	Omnivore	native
+Haemorhous mexicanus	House finch	yes	Haemorhous mexicanus	House Finch	HOFI	Granivore	introduced
+Drepanis coccinea	Iiwi	yes	Drepanis coccinea	ʻIʻiwi	IIWI	Nectarivore	native
+Pseudonestor xanthophrys	Kiwiku	yes	Pseudonestor xanthophrys	Kiwikiu	MAPA	Insectivore	native
+Paroreomyza montana	Maui alauahio	yes	Paroreomyza montana	Maui ʻAlauahio	MAAL	Insectivore	native
+Loxioides bailleui	Palila	yes	Loxioides bailleui	Palila	PALI	Granivore	native
+Zosterops japonicus	Warbling white-eye	yes	Zosterops japonicus	Warbling White-eye	WAWE	Omnivore	introduced
+Chasiempis sclateri	Kauai elepaio	no	Chasiempis sclateri	Kauaʻi ʻElepaio	KAEL		native
+Myadestes palmeri		no	Myadestes palmeri	Puaiohi	PUAI		native

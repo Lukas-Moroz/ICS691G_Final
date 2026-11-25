@@ -46,9 +46,10 @@ sample_name	asv_id	reads
 
 ### `birds.tsv` (Claude's side; listed here so everyone knows it)
 ```
-sample_name	band_number	species_scientific	species_common	species_code	island	foraging_guild	native_status	include_in_study	note
+sample_name	biosample_accession	band_number	collection_date	species_scientific	species_common	species_code	island	foraging_guild	native_status	include_in_study	note
 ```
 - `native_status` is `native` or `introduced`. `include_in_study` is `yes` or `no`.
+- `species_common` may contain Hawaiian spelling (ʻokina, kahakō); files are UTF-8.
 
 ### `classifications.tsv` (the classifier's output), columns in this exact order
 ```
@@ -159,8 +160,9 @@ Codex creates and edits **only** these files:
 
 **Everything else belongs to Claude**: `README.md`, `requirements.txt`, `.gitignore`,
 `config/`, this file, `docs/data_notes.md`, `docs/review_notes.md`, the numbered scripts
-`scripts/00_…` to `scripts/12_…`, `tests/test_bird_table.py`,
-`tests/test_prepare_references.py`, `tests/test_link_results.py`, and `tests/fixtures_data/`.
+`scripts/00_…` to `scripts/12_…`, `scripts/download_tools.py`, `tests/script_loader.py`,
+`tests/test_bird_table.py`, `tests/test_prepare_references.py`, `tests/test_link_results.py`,
+and `tests/fixtures_data/`.
 
 ## 8. Import convention
 

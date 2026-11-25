@@ -1,0 +1,3 @@
+run_accession	sample_accession	library_name	read_count	fastq_ftp	fastq_bytes	fastq_md5
+SRRTEST2	SAMNTEST2	16S_7	2000	ftp.example.org/SRRTEST2_1.fastq.gz;ftp.example.org/SRRTEST2_2.fastq.gz	30;40	ccc;ddd
+SRRTEST1	SAMNTEST1	COI_1	1000	ftp.example.org/SRRTEST1_1.fastq.gz;ftp.example.org/SRRTEST1_2.fastq.gz	10;20	aaa;bbb
