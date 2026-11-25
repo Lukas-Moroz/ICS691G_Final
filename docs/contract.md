@@ -160,9 +160,9 @@ Codex creates and edits **only** these files:
 
 **Everything else belongs to Claude**: `README.md`, `requirements.txt`, `.gitignore`,
 `config/`, this file, `docs/data_notes.md`, `docs/review_notes.md`, the numbered scripts
-`scripts/00_…` to `scripts/12_…`, `scripts/download_tools.py`, `tests/script_loader.py`,
-`tests/test_bird_table.py`, `tests/test_prepare_references.py`, `tests/test_link_results.py`,
-and `tests/fixtures_data/`.
+`scripts/00_…` to `scripts/12_…`, `scripts/download_tools.py`, `scripts/table_tools.py`,
+`tests/script_loader.py`, `tests/test_bird_table.py`, `tests/test_prepare_references.py`,
+`tests/test_demo_steps.py`, and `tests/fixtures_data/`.
 
 ## 8. Import convention
 
