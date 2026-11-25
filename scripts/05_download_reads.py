@@ -38,12 +38,12 @@ OUTPUT
 """
 
 import argparse
-import csv
 import shutil
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from download_tools import download_file, log_download
+from table_tools import read_tsv
 
 PROJECT_FOLDER = Path(__file__).resolve().parent.parent
 BIRDS_FILE = PROJECT_FOLDER / "data" / "processed" / "birds.tsv"
@@ -56,16 +56,6 @@ SAFETY_MARGIN_BYTES = 2_000_000_000
 # For the smoke test: a native and an introduced species, looked for on these islands in order.
 SMOKE_TEST_SPECIES = ["APAP", "WAWE"]
 SMOKE_TEST_ISLANDS = ["Kauai", "Maui", "Hawaii"]
-
-
-def read_tsv(path):
-    """Read a tab-separated table into a list of dictionaries (one per row)."""
-    rows = []
-    with open(path, encoding="utf-8", newline="") as table:
-        reader = csv.DictReader(table, delimiter="\t")
-        for row in reader:
-            rows.append(row)
-    return rows
 
 
 def runs_for_study_birds(marker):

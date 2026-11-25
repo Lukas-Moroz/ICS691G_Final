@@ -46,10 +46,11 @@ HOW TO RUN IT (from the project folder)
     It runs in about a second, so the smoke test is simply running it.
 """
 
-import csv
 import xml.etree.ElementTree as ElementTree
 from datetime import datetime
 from pathlib import Path
+
+from table_tools import read_tsv, write_tsv
 
 # ----------------------------------------------------------------------------------
 # Files this script reads and writes
@@ -91,28 +92,8 @@ ISLAND_FROM_EXTRA_COLUMN = {          # group B, column island
 
 
 # ==================================================================================
-# Reading and writing tables
+# Reading the BioSample records
 # ==================================================================================
-def read_tsv(path):
-    """Read a tab-separated table into a list of dictionaries (one per row, keyed by the header)."""
-    rows = []
-    with open(path, encoding="utf-8", newline="") as table:
-        reader = csv.DictReader(table, delimiter="\t")
-        for row in reader:
-            rows.append(row)
-    return rows
-
-
-def write_tsv(path, columns, rows):
-    """Write a list of dictionaries as a tab-separated table with the given column order."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with open(path, "w", encoding="utf-8", newline="") as table:
-        writer = csv.DictWriter(table, fieldnames=columns, delimiter="\t", lineterminator="\n")
-        writer.writeheader()
-        for row in rows:
-            writer.writerow(row)
-
-
 def read_biosample_file(xml_file):
     """
     Read one BioSample XML file downloaded from NCBI.
