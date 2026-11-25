@@ -1,0 +1,4 @@
+marker	match	mismatch	gap	min_coverage	chosen_by	reason
+COI	2	-3	-5	80	contract default	Starting values from docs/contract.md. Replace them after the Week 12 tuning run (scripts/08_run_parameter_tuning.py).
+ITS2	2	-3	-5	80	contract default	Starting values from docs/contract.md. Replace them after the Week 12 tuning run (scripts/08_run_parameter_tuning.py).
+16S	2	-3	-5	80	contract default	Starting values from docs/contract.md. Replace them after the Week 12 tuning run (scripts/08_run_parameter_tuning.py).
