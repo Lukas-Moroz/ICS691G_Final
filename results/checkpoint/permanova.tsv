@@ -1,0 +1,10 @@
+marker	factor	birds	groups	R2	pseudo_F	p_value	mean_within	mean_between
+COI	island	35	2	0.0703	2.495	0.001	0.901	0.937
+COI	foraging_guild	35	2	0.0427	1.472	0.043	0.912	0.926
+COI	native_status	35	2	0.0418	1.439	0.054	0.912	0.93
+ITS2	island	39	2	0.1232	5.199	0.001	0.644	0.724
+ITS2	foraging_guild	39	2	0.0487	1.895	0.077	0.676	0.694
+ITS2	native_status	39	2	0.0214	0.811	0.572	0.679	0.695
+16S	island	40	2	0.0502	2.01	0.012	0.743	0.766
+16S	foraging_guild	40	2	0.0703	2.873	0.001	0.735	0.773
+16S	native_status	40	2	0.0584	2.357	0.002	0.739	0.779

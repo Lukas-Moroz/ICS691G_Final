@@ -1,4 +1,4 @@
-marker	forward_name	forward_primer	reverse_name	reverse_primer	amplicon_bp_in_paper	source
-COI	LCO1490	GGTCAACAAATCATAAAGATATTGG	CO1-CFMRa	GGWACTAATCAATTTCCAAATCC	180	ANML primer pair (Jusino et al. 2019); sequences as printed in Costantini et al. 2024
-ITS2	ITS-S2F	ATGCGATACTTGGTGTGAAT	ITS-S3R	GACGCTTCTCCAGACTACAAT	226	Chen et al. 2010; sequences as printed in Costantini et al. 2024
-16S	515F	GTGYCAGCMGCCGCGGTAA	806R	GGACTACNVGGGTWTCTAAT	390	Earth Microbiome Project V4 primers (515F of Parada et al. 2016, 806R of Apprill et al. 2015). The paper names the EMP primers but does not print them; the first reads of the 16S runs start with GTGTCAGC/GTGCCAGC, which matches this 515F.
+marker	forward_name	forward_primer	reverse_name	reverse_primer	note
+COI	LCO1490	GGTCAACAAATCATAAAGATATTGG	CO1-CFMRa	GGWACTAATCAATTTCCAAATCC	ANML primers, as printed in Costantini et al. 2024
+ITS2	ITS-S2F	ATGCGATACTTGGTGTGAAT	ITS-S3R	GACGCTTCTCCAGACTACAAT	as printed in Costantini et al. 2024
+16S	515F	GTGYCAGCMGCCGCGGTAA	806R	GGACTACNVGGGTWTCTAAT	Reads 2 actually start with 939R (CTTGTGCGGGCCCCCGTCAATTC), so the amplicon is V4-V5. Only reads 1 are used, cut at the 806R site, to match the V4-only SILVA reference.

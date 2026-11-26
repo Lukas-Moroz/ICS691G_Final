@@ -1,0 +1,535 @@
+marker	sample_name	species	island	family	reads
+COI	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Geometridae	1165
+COI	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Oecophoridae	16550
+COI	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Syrphidae	9
+COI	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Geometridae	38
+COI	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Oecophoridae	817
+COI	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Sciaridae	316
+COI	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Syrphidae	22
+COI	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Tortricidae	3139
+COI	1490-89715-16S	Hawaiʻi ʻAmakihi	Hawaii	Crambidae	5648
+COI	1490-89715-16S	Hawaiʻi ʻAmakihi	Hawaii	Lycaenidae	9
+COI	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Braconidae	822
+COI	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Desidae	2647
+COI	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Noctuidae	1309
+COI	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Braconidae	6640
+COI	1661-42928-16S	ʻApapane	Hawaii	Aulacigastridae	403
+COI	1661-42928-16S	ʻApapane	Hawaii	Delphacidae	225
+COI	1661-42928-16S	ʻApapane	Hawaii	Syrphidae	77
+COI	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Lycaenidae	4042
+COI	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Aphididae	360
+COI	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Entomobryidae	1318
+COI	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Fringillidae	374
+COI	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Geometridae	9140
+COI	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Ichneumonidae	1083
+COI	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Aphididae	7
+COI	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Desidae	151
+COI	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Ichneumonidae	27
+COI	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Schreckensteiniidae	1355
+COI	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Tortricidae	27985
+COI	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Braconidae	27
+COI	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Crambidae	985
+COI	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Geometridae	66
+COI	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Noctuidae	222
+COI	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Schreckensteiniidae	14420
+COI	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Tetragnathidae	615
+COI	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Theridiidae	1228
+COI	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Tortricidae	521
+COI	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Aphididae	8163
+COI	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Fringillidae	20
+COI	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Geometridae	1111
+COI	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Ichneumonidae	373
+COI	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Thomisidae	2213
+COI	1831-93061-16S	ʻApapane	Hawaii	Fringillidae	23
+COI	1831-93061-16S	ʻApapane	Hawaii	Syrphidae	29312
+COI	1861-01662-16S	ʻIʻiwi	Hawaii	Cecidomyiidae	26914
+COI	1881-73672-16S	ʻApapane	Hawaii	Achatinellidae	1916
+COI	1881-73672-16S	ʻApapane	Hawaii	Caeciliusidae	542
+COI	1881-73672-16S	ʻApapane	Hawaii	Drepanidae	4847
+COI	1881-73672-16S	ʻApapane	Hawaii	Fringillidae	20
+COI	1881-73672-16S	ʻApapane	Hawaii	Geometridae	6668
+COI	1881-73672-16S	ʻApapane	Hawaii	Gracillariidae	1477
+COI	1881-73672-16S	ʻApapane	Hawaii	Ichneumonidae	27
+COI	1881-73672-16S	ʻApapane	Hawaii	Philodromidae	189
+COI	1881-73672-16S	ʻApapane	Hawaii	Schreckensteiniidae	1368
+COI	1881-73672-16S	ʻApapane	Hawaii	Sciaridae	136
+COI	1881-73673-16S	ʻApapane	Hawaii	Ceratopogonidae	24599
+COI	1881-73673-16S	ʻApapane	Hawaii	Fringillidae	29
+COI	1881-73673-16S	ʻApapane	Hawaii	Geometridae	22172
+COI	1881-73673-16S	ʻApapane	Hawaii	Sciaridae	174
+COI	1881-73676-16S	ʻApapane	Hawaii	Delphacidae	572
+COI	1881-73676-16S	ʻApapane	Hawaii	Fringillidae	10
+COI	1881-73676-16S	ʻApapane	Hawaii	Geometridae	9164
+COI	1881-73676-16S	ʻApapane	Hawaii	Philodromidae	259
+COI	1931-02151-16S	ʻIʻiwi	Hawaii	Achatinellidae	2919
+COI	1931-02151-16S	ʻIʻiwi	Hawaii	Anystidae	928
+COI	1931-02151-16S	ʻIʻiwi	Hawaii	Ceratopogonidae	4618
+COI	1931-02151-16S	ʻIʻiwi	Hawaii	Erebidae	341
+COI	1931-02151-16S	ʻIʻiwi	Hawaii	Geometridae	2099
+COI	1931-02151-16S	ʻIʻiwi	Hawaii	Psocidae	599
+COI	1931-02151-16S	ʻIʻiwi	Hawaii	Sciaridae	1910
+COI	1931-02151-16S	ʻIʻiwi	Hawaii	Theridiidae	12804
+COI	1931-02151-16S	ʻIʻiwi	Hawaii	Xyloryctidae	114
+COI	2280-08965-16S	Warbling White-eye	Hawaii	Delphacidae	132
+COI	2280-08965-16S	Warbling White-eye	Hawaii	Theridiidae	1909
+COI	2280-08994-16S	Warbling White-eye	Hawaii	Philodromidae	9409
+COI	2280-09024-16S	Warbling White-eye	Maui	Aphididae	52
+COI	2280-09024-16S	Warbling White-eye	Maui	Crambidae	18936
+COI	2280-09024-16S	Warbling White-eye	Maui	Ichneumonidae	61
+COI	2280-09024-16S	Warbling White-eye	Maui	Noctuidae	2406
+COI	2280-09024-16S	Warbling White-eye	Maui	Schreckensteiniidae	58
+COI	2280-09047-16S	Warbling White-eye	Maui	Caeciliusidae	55
+COI	2280-09047-16S	Warbling White-eye	Maui	Drosophilidae	13
+COI	2280-09047-16S	Warbling White-eye	Maui	Erebidae	14862
+COI	2280-09047-16S	Warbling White-eye	Maui	Geometridae	5203
+COI	2280-09047-16S	Warbling White-eye	Maui	Theridiidae	792
+COI	2280-09047-16S	Warbling White-eye	Maui	Tortricidae	42
+COI	2280-09058-16S	Warbling White-eye	Hawaii	Desidae	25
+COI	2280-09058-16S	Warbling White-eye	Hawaii	Erebidae	11060
+COI	2280-09058-16S	Warbling White-eye	Hawaii	Lycaenidae	687
+COI	2280-09058-16S	Warbling White-eye	Hawaii	Platygastridae	5789
+COI	2280-09058-16S	Warbling White-eye	Hawaii	Theridiidae	6467
+COI	2280-09093-16S	Warbling White-eye	Maui	Aphididae	25
+COI	2280-09093-16S	Warbling White-eye	Maui	Chrysomelidae	2381
+COI	2280-09093-16S	Warbling White-eye	Maui	Crambidae	1759
+COI	2280-09093-16S	Warbling White-eye	Maui	Geometridae	2931
+COI	2280-09093-16S	Warbling White-eye	Maui	Linyphiidae	846
+COI	2280-09093-16S	Warbling White-eye	Maui	Tetragnathidae	1152
+COI	2280-09093-16S	Warbling White-eye	Maui	Theridiidae	4015
+COI	2280-09093-16S	Warbling White-eye	Maui	Thomisidae	375
+COI	2280-37867-16S	Warbling White-eye	Hawaii	Braconidae	5
+COI	2280-37867-16S	Warbling White-eye	Hawaii	Drosophilidae	672
+COI	2280-37867-16S	Warbling White-eye	Hawaii	Ephydridae	409
+COI	2280-37867-16S	Warbling White-eye	Hawaii	Linyphiidae	1766
+COI	2280-37867-16S	Warbling White-eye	Hawaii	Phlaeothripidae	7840
+COI	2280-37867-16S	Warbling White-eye	Hawaii	Syrphidae	778
+COI	2280-37867-16S	Warbling White-eye	Hawaii	Tetragnathidae	690
+COI	2430-73363-16S	Warbling White-eye	Maui	Aphididae	117
+COI	2430-73363-16S	Warbling White-eye	Maui	Crambidae	2069
+COI	2430-73363-16S	Warbling White-eye	Maui	Fringillidae	11
+COI	2430-73363-16S	Warbling White-eye	Maui	Gelechiidae	3258
+COI	2430-73363-16S	Warbling White-eye	Maui	Ichneumonidae	12
+COI	2430-73363-16S	Warbling White-eye	Maui	Nymphalidae	1119
+COI	2430-73363-16S	Warbling White-eye	Maui	Tetragnathidae	1606
+COI	2441-93911-16S	ʻIʻiwi	Maui	Aphididae	18577
+COI	2441-93911-16S	ʻIʻiwi	Maui	Gelechiidae	5882
+COI	2441-93911-16S	ʻIʻiwi	Maui	Geometridae	8971
+COI	2441-93911-16S	ʻIʻiwi	Maui	Linyphiidae	2069
+COI	2441-93911-16S	ʻIʻiwi	Maui	Nymphalidae	1638
+COI	2441-93918-16S	ʻIʻiwi	Maui	Bethylidae	1235
+COI	2441-93918-16S	ʻIʻiwi	Maui	Calliphoridae	854
+COI	2441-93918-16S	ʻIʻiwi	Maui	Cecidomyiidae	4186
+COI	2441-93918-16S	ʻIʻiwi	Maui	Crambidae	1672
+COI	2441-93918-16S	ʻIʻiwi	Maui	Geometridae	16743
+COI	2441-93918-16S	ʻIʻiwi	Maui	Hybotidae	618
+COI	2441-93918-16S	ʻIʻiwi	Maui	Limoniidae	1558
+COI	2441-93918-16S	ʻIʻiwi	Maui	Thomisidae	3
+COI	2441-94079-16S	ʻIʻiwi	Maui	Anystidae	348
+COI	2441-94079-16S	ʻIʻiwi	Maui	Aphididae	58
+COI	2441-94079-16S	ʻIʻiwi	Maui	Geometridae	1632
+COI	2441-94079-16S	ʻIʻiwi	Maui	Schreckensteiniidae	19041
+COI	2591-08246-16S	ʻApapane	Maui	Ceratopogonidae	14922
+COI	2591-08250-16S	ʻApapane	Maui	Thomisidae	39675
+COI	2591-08284-16S	ʻIʻiwi	Hawaii	Geometridae	6024
+COI	2591-08284-16S	ʻIʻiwi	Hawaii	Psychodidae	1061
+COI	2591-56427-16S	ʻApapane	Maui	Fringillidae	373
+COI	2591-56427-16S	ʻApapane	Maui	Geometridae	16131
+COI	2591-56427-16S	ʻApapane	Maui	Sepsidae	28158
+COI	2610-29520-16S	Warbling White-eye	Maui	Apidae	745
+COI	2610-29520-16S	Warbling White-eye	Maui	Gelechiidae	22240
+COI	2610-29520-16S	Warbling White-eye	Maui	Geometridae	490
+COI	2610-29520-16S	Warbling White-eye	Maui	Syrphidae	6091
+COI	2610-29520-16S	Warbling White-eye	Maui	Tetragnathidae	10
+COI	2610-29520-16S	Warbling White-eye	Maui	Theridiidae	97
+COI	2610-29520-16S	Warbling White-eye	Maui	Tineidae	4319
+COI	2661-06676-16S	ʻIʻiwi	Hawaii	Crambidae	828
+COI	2661-06676-16S	ʻIʻiwi	Hawaii	Gelechiidae	560
+COI	2661-06676-16S	ʻIʻiwi	Hawaii	Geometridae	1884
+COI	2661-06676-16S	ʻIʻiwi	Hawaii	Sciaridae	7949
+COI	2661-06676-16S	ʻIʻiwi	Hawaii	Xyloryctidae	1266
+COI	2821-57856-16S	ʻIʻiwi	Maui	Aphididae	1236
+COI	2821-57856-16S	ʻIʻiwi	Maui	Crambidae	10696
+COI	2821-57856-16S	ʻIʻiwi	Maui	Geometridae	6974
+COI	2821-57856-16S	ʻIʻiwi	Maui	Ichneumonidae	899
+ITS2	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Anacardiaceae	12358
+ITS2	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Myrtaceae	87
+ITS2	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Urticaceae	75
+ITS2	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Anacardiaceae	595
+ITS2	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Myrtaceae	2557
+ITS2	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Pittosporaceae	1853
+ITS2	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Urticaceae	1430
+ITS2	1490-89715-16S	Hawaiʻi ʻAmakihi	Hawaii	Myrtaceae	9810
+ITS2	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Asteraceae	2250
+ITS2	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Chenopodiaceae	742
+ITS2	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Fabaceae	7675
+ITS2	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Poaceae	611
+ITS2	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Asteraceae	1275
+ITS2	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Chenopodiaceae	1316
+ITS2	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Fabaceae	523
+ITS2	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Poaceae	8930
+ITS2	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Scrophulariaceae	1243
+ITS2	1661-42928-16S	ʻApapane	Hawaii	Cannabaceae	8
+ITS2	1661-42928-16S	ʻApapane	Hawaii	Ericaceae	28
+ITS2	1661-42928-16S	ʻApapane	Hawaii	Myrtaceae	14727
+ITS2	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Cannabaceae	402
+ITS2	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Cucurbitaceae	379
+ITS2	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Cyperaceae	545
+ITS2	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Myrtaceae	13590
+ITS2	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Poaceae	394
+ITS2	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Rosaceae	2742
+ITS2	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Ericaceae	9462
+ITS2	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Rosaceae	940
+ITS2	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Ericaceae	1331
+ITS2	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Fabaceae	111
+ITS2	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Myrtaceae	8
+ITS2	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Poaceae	6781
+ITS2	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Rosaceae	2774
+ITS2	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Ericaceae	5834
+ITS2	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Myrtaceae	10
+ITS2	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Rosaceae	3259
+ITS2	1821-67460-16S	Hawaiʻi ʻAmakihi	Maui	Ericaceae	30691
+ITS2	1821-67460-16S	Hawaiʻi ʻAmakihi	Maui	Myrtaceae	5
+ITS2	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Ericaceae	143
+ITS2	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Myrtaceae	2034
+ITS2	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Primulaceae	14
+ITS2	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Rosaceae	843
+ITS2	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Rubiaceae	561
+ITS2	1831-93061-16S	ʻApapane	Hawaii	Myrtaceae	23945
+ITS2	1861-01662-16S	ʻIʻiwi	Hawaii	Fabaceae	866
+ITS2	1861-01662-16S	ʻIʻiwi	Hawaii	Myrtaceae	19949
+ITS2	1881-73672-16S	ʻApapane	Hawaii	Myrtaceae	18615
+ITS2	1881-73672-16S	ʻApapane	Hawaii	Rosaceae	2209
+ITS2	1881-73673-16S	ʻApapane	Hawaii	Myrtaceae	23641
+ITS2	1881-73676-16S	ʻApapane	Hawaii	Fabaceae	3
+ITS2	1881-73676-16S	ʻApapane	Hawaii	Myrtaceae	11863
+ITS2	1931-02151-16S	ʻIʻiwi	Hawaii	Ericaceae	4038
+ITS2	1931-02151-16S	ʻIʻiwi	Hawaii	Myrtaceae	6486
+ITS2	1931-02151-16S	ʻIʻiwi	Hawaii	Rosaceae	1906
+ITS2	2280-08965-16S	Warbling White-eye	Hawaii	Myrtaceae	21033
+ITS2	2280-08965-16S	Warbling White-eye	Hawaii	Rubiaceae	773
+ITS2	2280-08994-16S	Warbling White-eye	Hawaii	Fabaceae	228
+ITS2	2280-08994-16S	Warbling White-eye	Hawaii	Myrtaceae	28286
+ITS2	2280-09024-16S	Warbling White-eye	Maui	Ericaceae	2486
+ITS2	2280-09024-16S	Warbling White-eye	Maui	Myrtaceae	5
+ITS2	2280-09024-16S	Warbling White-eye	Maui	Rosaceae	5879
+ITS2	2280-09058-16S	Warbling White-eye	Hawaii	Myrtaceae	6
+ITS2	2280-09058-16S	Warbling White-eye	Hawaii	Rosaceae	136
+ITS2	2280-09058-16S	Warbling White-eye	Hawaii	Rubiaceae	1986
+ITS2	2280-09058-16S	Warbling White-eye	Hawaii	Urticaceae	4616
+ITS2	2280-09093-16S	Warbling White-eye	Maui	Ericaceae	159
+ITS2	2280-09093-16S	Warbling White-eye	Maui	Myrtaceae	4
+ITS2	2280-09093-16S	Warbling White-eye	Maui	Rosaceae	10136
+ITS2	2280-37861-16S	Warbling White-eye	Hawaii	Fabaceae	2426
+ITS2	2280-37861-16S	Warbling White-eye	Hawaii	Poaceae	4173
+ITS2	2280-37861-16S	Warbling White-eye	Hawaii	Scrophulariaceae	6987
+ITS2	2280-37867-16S	Warbling White-eye	Hawaii	Chenopodiaceae	7
+ITS2	2280-37867-16S	Warbling White-eye	Hawaii	Fabaceae	51
+ITS2	2280-37867-16S	Warbling White-eye	Hawaii	Rosaceae	10124
+ITS2	2430-73363-16S	Warbling White-eye	Maui	Ericaceae	12218
+ITS2	2430-73363-16S	Warbling White-eye	Maui	Myrtaceae	213
+ITS2	2430-73363-16S	Warbling White-eye	Maui	Primulaceae	37
+ITS2	2430-73363-16S	Warbling White-eye	Maui	Rosaceae	1146
+ITS2	2441-93911-16S	ʻIʻiwi	Maui	Ericaceae	578
+ITS2	2441-93911-16S	ʻIʻiwi	Maui	Myrtaceae	16919
+ITS2	2441-93911-16S	ʻIʻiwi	Maui	Primulaceae	195
+ITS2	2441-93911-16S	ʻIʻiwi	Maui	Rosaceae	59
+ITS2	2441-93918-16S	ʻIʻiwi	Maui	Ericaceae	352
+ITS2	2441-93918-16S	ʻIʻiwi	Maui	Myrtaceae	12324
+ITS2	2441-93918-16S	ʻIʻiwi	Maui	Rosaceae	4437
+ITS2	2441-94079-16S	ʻIʻiwi	Maui	Ericaceae	11950
+ITS2	2441-94079-16S	ʻIʻiwi	Maui	Rosaceae	335
+ITS2	2591-08246-16S	ʻApapane	Maui	Ericaceae	989
+ITS2	2591-08246-16S	ʻApapane	Maui	Myrtaceae	18895
+ITS2	2591-08246-16S	ʻApapane	Maui	Rubiaceae	655
+ITS2	2591-08250-16S	ʻApapane	Maui	Myrtaceae	21519
+ITS2	2591-08264-16S	ʻApapane	Maui	Myrtaceae	32698
+ITS2	2591-08284-16S	ʻIʻiwi	Hawaii	Myrtaceae	10563
+ITS2	2591-08284-16S	ʻIʻiwi	Hawaii	Rosaceae	4575
+ITS2	2591-56427-16S	ʻApapane	Maui	Ericaceae	1077
+ITS2	2591-56427-16S	ʻApapane	Maui	Myrtaceae	21715
+ITS2	2591-56430-16S	ʻApapane	Maui	Myrtaceae	5
+ITS2	2591-56430-16S	ʻApapane	Maui	Rubiaceae	19127
+ITS2	2610-29520-16S	Warbling White-eye	Maui	Cannabaceae	83
+ITS2	2610-29520-16S	Warbling White-eye	Maui	Ericaceae	47
+ITS2	2610-29520-16S	Warbling White-eye	Maui	Myrtaceae	1780
+ITS2	2610-29520-16S	Warbling White-eye	Maui	Poaceae	304
+ITS2	2610-29520-16S	Warbling White-eye	Maui	Primulaceae	2470
+ITS2	2610-29520-16S	Warbling White-eye	Maui	Rosaceae	2235
+ITS2	2610-29520-16S	Warbling White-eye	Maui	Sapindaceae	2621
+ITS2	2610-29520-16S	Warbling White-eye	Maui	Urticaceae	8
+ITS2	2661-06676-16S	ʻIʻiwi	Hawaii	Cannabaceae	204
+ITS2	2661-06676-16S	ʻIʻiwi	Hawaii	Myrtaceae	20045
+ITS2	2661-06676-16S	ʻIʻiwi	Hawaii	Rosaceae	231
+ITS2	2821-57856-16S	ʻIʻiwi	Maui	Ericaceae	7855
+ITS2	2821-57856-16S	ʻIʻiwi	Maui	Fabaceae	2421
+ITS2	2821-57856-16S	ʻIʻiwi	Maui	Myrtaceae	3236
+ITS2	2821-57897-16S	ʻIʻiwi	Maui	Asteraceae	580
+ITS2	2821-57897-16S	ʻIʻiwi	Maui	Brassicaceae	2172
+ITS2	2821-57897-16S	ʻIʻiwi	Maui	Ericaceae	6
+ITS2	2821-57897-16S	ʻIʻiwi	Maui	Myrtaceae	13026
+ITS2	2821-57897-16S	ʻIʻiwi	Maui	Rubiaceae	1309
+ITS2	2821-57897-16S	ʻIʻiwi	Maui	Urticaceae	1987
+16S	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Beijerinckiaceae	34
+16S	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Diplorickettsiaceae	3
+16S	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Erwiniaceae	73
+16S	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Microbacteriaceae	154
+16S	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Nocardioidaceae	1449
+16S	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Propionibacteriaceae	7
+16S	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Pseudomonadaceae	543
+16S	1490-89708-16S	Hawaiʻi ʻAmakihi	Hawaii	Sphingomonadaceae	6
+16S	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Beijerinckiaceae	711
+16S	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Erwiniaceae	924
+16S	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Microbacteriaceae	825
+16S	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Mycobacteriaceae	69
+16S	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Nocardiaceae	1345
+16S	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Nocardioidaceae	1101
+16S	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Propionibacteriaceae	3
+16S	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Pseudomonadaceae	51
+16S	1490-89710-16S	Hawaiʻi ʻAmakihi	Hawaii	Sphingomonadaceae	209
+16S	1490-89715-16S	Hawaiʻi ʻAmakihi	Hawaii	Lactobacillaceae	17156
+16S	1490-89715-16S	Hawaiʻi ʻAmakihi	Hawaii	Propionibacteriaceae	63
+16S	1490-89715-16S	Hawaiʻi ʻAmakihi	Hawaii	Pseudomonadaceae	1634
+16S	1490-89715-16S	Hawaiʻi ʻAmakihi	Hawaii	Staphylococcaceae	1981
+16S	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Beijerinckiaceae	121
+16S	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Corynebacteriaceae	47
+16S	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Microbacteriaceae	1105
+16S	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Nocardioidaceae	229
+16S	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Propionibacteriaceae	188
+16S	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Pseudomonadaceae	3295
+16S	1601-34270-16S	Hawaiʻi ʻAmakihi	Hawaii	Pseudonocardiaceae	438
+16S	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Bacillaceae	165
+16S	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Beijerinckiaceae	25
+16S	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Clostridiaceae	7713
+16S	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Diplorickettsiaceae	7
+16S	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Erysipelotrichaceae	11
+16S	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Leuconostocaceae	1302
+16S	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Microbacteriaceae	228
+16S	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Micromonosporaceae	1950
+16S	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Nocardiaceae	340
+16S	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Pseudomonadaceae	89
+16S	1601-34271-16S	Hawaiʻi ʻAmakihi	Hawaii	Pseudonocardiaceae	1570
+16S	1661-42928-16S	ʻApapane	Hawaii	Beijerinckiaceae	6
+16S	1661-42928-16S	ʻApapane	Hawaii	Clostridiaceae	18
+16S	1661-42928-16S	ʻApapane	Hawaii	Diplorickettsiaceae	44143
+16S	1661-42928-16S	ʻApapane	Hawaii	Erwiniaceae	27
+16S	1661-42928-16S	ʻApapane	Hawaii	Erysipelotrichaceae	28
+16S	1661-42928-16S	ʻApapane	Hawaii	Kordiimonadaceae	6
+16S	1661-42928-16S	ʻApapane	Hawaii	Pseudohongiellaceae	14
+16S	1661-42928-16S	ʻApapane	Hawaii	Pseudomonadaceae	96
+16S	1661-42928-16S	ʻApapane	Hawaii	Rhizobiaceae	14
+16S	1661-42928-16S	ʻApapane	Hawaii	Sphingomonadaceae	168
+16S	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Acetobacteraceae	5687
+16S	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Bacillaceae	80
+16S	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Beijerinckiaceae	696
+16S	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Diplorickettsiaceae	36328
+16S	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Erysipelotrichaceae	277
+16S	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Kordiimonadaceae	221
+16S	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Propionibacteriaceae	265
+16S	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Pseudohongiellaceae	327
+16S	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Pseudomonadaceae	2296
+16S	1711-72698-032616-16S	ʻIʻiwi	Hawaii	Sphingomonadaceae	2707
+16S	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Burkholderiaceae	37
+16S	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Corynebacteriaceae	63
+16S	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Lachnospiraceae	1742
+16S	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Microbacteriaceae	138
+16S	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Propionibacteriaceae	62
+16S	1821-67452-16S	Hawaiʻi ʻAmakihi	Maui	Pseudomonadaceae	1784
+16S	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Diplorickettsiaceae	3
+16S	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Erwiniaceae	422
+16S	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Pseudomonadaceae	12736
+16S	1821-67457-16S	Hawaiʻi ʻAmakihi	Maui	Xanthomonadaceae	1924
+16S	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Beijerinckiaceae	110
+16S	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Diplorickettsiaceae	6195
+16S	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Erwiniaceae	559
+16S	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Microbacteriaceae	16
+16S	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Propionibacteriaceae	7
+16S	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Pseudomonadaceae	210
+16S	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Pseudonocardiaceae	17
+16S	1821-67459-16S	Hawaiʻi ʻAmakihi	Maui	Xanthomonadaceae	170
+16S	1821-67460-16S	Hawaiʻi ʻAmakihi	Maui	Burkholderiaceae	958
+16S	1821-67460-16S	Hawaiʻi ʻAmakihi	Maui	Diplorickettsiaceae	971
+16S	1821-67460-16S	Hawaiʻi ʻAmakihi	Maui	Pseudomonadaceae	28406
+16S	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Beijerinckiaceae	404
+16S	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Catellicoccaceae	4
+16S	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Microbacteriaceae	3994
+16S	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Nocardiaceae	33
+16S	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Pseudomonadaceae	124
+16S	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Pseudonocardiaceae	105
+16S	1821-67465-16S	Hawaiʻi ʻAmakihi	Maui	Rhizobiaceae	51
+16S	1831-93061-16S	ʻApapane	Hawaii	Acetobacteraceae	1519
+16S	1831-93061-16S	ʻApapane	Hawaii	Corynebacteriaceae	177
+16S	1831-93061-16S	ʻApapane	Hawaii	Diplorickettsiaceae	811
+16S	1831-93061-16S	ʻApapane	Hawaii	Erwiniaceae	66
+16S	1831-93061-16S	ʻApapane	Hawaii	Kordiimonadaceae	1242
+16S	1831-93061-16S	ʻApapane	Hawaii	Microbacteriaceae	118
+16S	1831-93061-16S	ʻApapane	Hawaii	Moraxellaceae	323
+16S	1831-93061-16S	ʻApapane	Hawaii	Pseudohongiellaceae	1427
+16S	1831-93061-16S	ʻApapane	Hawaii	Pseudomonadaceae	7348
+16S	1831-93061-16S	ʻApapane	Hawaii	Sphingomonadaceae	6075
+16S	1861-01662-16S	ʻIʻiwi	Hawaii	Moraxellaceae	311
+16S	1861-01662-16S	ʻIʻiwi	Hawaii	Propionibacteriaceae	654
+16S	1861-01662-16S	ʻIʻiwi	Hawaii	Pseudomonadaceae	13152
+16S	1861-01662-16S	ʻIʻiwi	Hawaii	Sphingomonadaceae	1525
+16S	1881-73672-16S	ʻApapane	Hawaii	Beijerinckiaceae	74
+16S	1881-73672-16S	ʻApapane	Hawaii	Diplorickettsiaceae	1309
+16S	1881-73672-16S	ʻApapane	Hawaii	Kordiimonadaceae	59
+16S	1881-73672-16S	ʻApapane	Hawaii	Microbacteriaceae	546
+16S	1881-73672-16S	ʻApapane	Hawaii	Mycobacteriaceae	286
+16S	1881-73672-16S	ʻApapane	Hawaii	Pseudohongiellaceae	21
+16S	1881-73672-16S	ʻApapane	Hawaii	Pseudomonadaceae	456
+16S	1881-73672-16S	ʻApapane	Hawaii	Rhizobiaceae	43
+16S	1881-73672-16S	ʻApapane	Hawaii	Sphingomonadaceae	415
+16S	1881-73673-16S	ʻApapane	Hawaii	Corynebacteriaceae	81
+16S	1881-73673-16S	ʻApapane	Hawaii	Diplorickettsiaceae	4525
+16S	1881-73673-16S	ʻApapane	Hawaii	Microbacteriaceae	96
+16S	1881-73673-16S	ʻApapane	Hawaii	Nocardioidaceae	6157
+16S	1881-73673-16S	ʻApapane	Hawaii	Pseudomonadaceae	524
+16S	1881-73673-16S	ʻApapane	Hawaii	Rhizobiaceae	31
+16S	1881-73676-16S	ʻApapane	Hawaii	Beijerinckiaceae	150
+16S	1881-73676-16S	ʻApapane	Hawaii	Microbacteriaceae	754
+16S	1881-73676-16S	ʻApapane	Hawaii	Moraxellaceae	799
+16S	1881-73676-16S	ʻApapane	Hawaii	Nocardioidaceae	182
+16S	1881-73676-16S	ʻApapane	Hawaii	Propionibacteriaceae	179
+16S	1881-73676-16S	ʻApapane	Hawaii	Pseudomonadaceae	901
+16S	1881-73676-16S	ʻApapane	Hawaii	Rhizobiaceae	2058
+16S	1931-02151-16S	ʻIʻiwi	Hawaii	Bacillaceae	29655
+16S	1931-02151-16S	ʻIʻiwi	Hawaii	Beijerinckiaceae	80
+16S	1931-02151-16S	ʻIʻiwi	Hawaii	Diplorickettsiaceae	130
+16S	1931-02151-16S	ʻIʻiwi	Hawaii	Erysipelatoclostridiaceae	2383
+16S	1931-02151-16S	ʻIʻiwi	Hawaii	Erysipelotrichaceae	9932
+16S	1931-02151-16S	ʻIʻiwi	Hawaii	Microbacteriaceae	366
+16S	1931-02151-16S	ʻIʻiwi	Hawaii	Mycobacteriaceae	46
+16S	1931-02151-16S	ʻIʻiwi	Hawaii	Propionibacteriaceae	8
+16S	1931-02151-16S	ʻIʻiwi	Hawaii	Pseudomonadaceae	401
+16S	2280-08965-16S	Warbling White-eye	Hawaii	Diplorickettsiaceae	12
+16S	2280-08965-16S	Warbling White-eye	Hawaii	Lactobacillaceae	34017
+16S	2280-08965-16S	Warbling White-eye	Hawaii	Microbacteriaceae	10
+16S	2280-08965-16S	Warbling White-eye	Hawaii	Morganellaceae	2
+16S	2280-08994-16S	Warbling White-eye	Hawaii	Beijerinckiaceae	236
+16S	2280-08994-16S	Warbling White-eye	Hawaii	Microbacteriaceae	4126
+16S	2280-08994-16S	Warbling White-eye	Hawaii	Propionibacteriaceae	56
+16S	2280-08994-16S	Warbling White-eye	Hawaii	Pseudomonadaceae	675
+16S	2280-08994-16S	Warbling White-eye	Hawaii	Rhizobiaceae	1376
+16S	2280-09024-16S	Warbling White-eye	Maui	Erwiniaceae	1293
+16S	2280-09024-16S	Warbling White-eye	Maui	Pseudomonadaceae	864
+16S	2280-09024-16S	Warbling White-eye	Maui	Xanthomonadaceae	154
+16S	2280-09047-16S	Warbling White-eye	Maui	Beijerinckiaceae	2189
+16S	2280-09047-16S	Warbling White-eye	Maui	Burkholderiaceae	31
+16S	2280-09047-16S	Warbling White-eye	Maui	Erwiniaceae	669
+16S	2280-09047-16S	Warbling White-eye	Maui	Microbacteriaceae	309
+16S	2280-09047-16S	Warbling White-eye	Maui	Pseudomonadaceae	1415
+16S	2280-09047-16S	Warbling White-eye	Maui	Sphingomonadaceae	95
+16S	2280-09058-16S	Warbling White-eye	Hawaii	Beijerinckiaceae	30
+16S	2280-09058-16S	Warbling White-eye	Hawaii	Lactobacillaceae	13093
+16S	2280-09058-16S	Warbling White-eye	Hawaii	Microbacteriaceae	363
+16S	2280-09058-16S	Warbling White-eye	Hawaii	Pseudonocardiaceae	1397
+16S	2280-09093-16S	Warbling White-eye	Maui	Lactobacillaceae	585
+16S	2280-09093-16S	Warbling White-eye	Maui	Pseudomonadaceae	3
+16S	2280-37861-16S	Warbling White-eye	Hawaii	Beijerinckiaceae	139
+16S	2280-37861-16S	Warbling White-eye	Hawaii	Microbacteriaceae	506
+16S	2280-37861-16S	Warbling White-eye	Hawaii	Pseudomonadaceae	4791
+16S	2280-37861-16S	Warbling White-eye	Hawaii	Pseudonocardiaceae	4525
+16S	2280-37861-16S	Warbling White-eye	Hawaii	Xanthomonadaceae	416
+16S	2280-37867-16S	Warbling White-eye	Hawaii	Bacillaceae	25
+16S	2280-37867-16S	Warbling White-eye	Hawaii	Beijerinckiaceae	69
+16S	2280-37867-16S	Warbling White-eye	Hawaii	Microbacteriaceae	89
+16S	2280-37867-16S	Warbling White-eye	Hawaii	Mycobacteriaceae	8
+16S	2280-37867-16S	Warbling White-eye	Hawaii	Pseudomonadaceae	3
+16S	2280-37867-16S	Warbling White-eye	Hawaii	Pseudonocardiaceae	27
+16S	2430-73363-16S	Warbling White-eye	Maui	Burkholderiaceae	38
+16S	2430-73363-16S	Warbling White-eye	Maui	Catellicoccaceae	132
+16S	2430-73363-16S	Warbling White-eye	Maui	Erwiniaceae	835
+16S	2430-73363-16S	Warbling White-eye	Maui	Leuconostocaceae	1961
+16S	2430-73363-16S	Warbling White-eye	Maui	Microbacteriaceae	51
+16S	2430-73363-16S	Warbling White-eye	Maui	Propionibacteriaceae	17
+16S	2430-73363-16S	Warbling White-eye	Maui	Pseudomonadaceae	906
+16S	2441-93911-16S	ʻIʻiwi	Maui	Beijerinckiaceae	140
+16S	2441-93911-16S	ʻIʻiwi	Maui	Burkholderiaceae	56
+16S	2441-93911-16S	ʻIʻiwi	Maui	Catellicoccaceae	3977
+16S	2441-93911-16S	ʻIʻiwi	Maui	Corynebacteriaceae	23
+16S	2441-93911-16S	ʻIʻiwi	Maui	Microbacteriaceae	91
+16S	2441-93911-16S	ʻIʻiwi	Maui	Propionibacteriaceae	44
+16S	2441-93911-16S	ʻIʻiwi	Maui	Pseudomonadaceae	1178
+16S	2441-93918-16S	ʻIʻiwi	Maui	Beijerinckiaceae	1376
+16S	2441-93918-16S	ʻIʻiwi	Maui	Catellicoccaceae	4
+16S	2441-93918-16S	ʻIʻiwi	Maui	Corynebacteriaceae	343
+16S	2441-93918-16S	ʻIʻiwi	Maui	Microbacteriaceae	1666
+16S	2441-93918-16S	ʻIʻiwi	Maui	Propionibacteriaceae	55
+16S	2441-93918-16S	ʻIʻiwi	Maui	Pseudomonadaceae	22440
+16S	2441-93918-16S	ʻIʻiwi	Maui	Sphingomonadaceae	630
+16S	2441-94079-16S	ʻIʻiwi	Maui	Bacillaceae	137
+16S	2441-94079-16S	ʻIʻiwi	Maui	Beijerinckiaceae	62
+16S	2441-94079-16S	ʻIʻiwi	Maui	Burkholderiaceae	94
+16S	2441-94079-16S	ʻIʻiwi	Maui	Catellicoccaceae	8
+16S	2441-94079-16S	ʻIʻiwi	Maui	Corynebacteriaceae	154
+16S	2441-94079-16S	ʻIʻiwi	Maui	Erysipelatoclostridiaceae	1229
+16S	2441-94079-16S	ʻIʻiwi	Maui	Microbacteriaceae	93
+16S	2441-94079-16S	ʻIʻiwi	Maui	Propionibacteriaceae	29
+16S	2441-94079-16S	ʻIʻiwi	Maui	Pseudomonadaceae	2777
+16S	2441-94079-16S	ʻIʻiwi	Maui	Pseudonocardiaceae	694
+16S	2591-08246-16S	ʻApapane	Maui	Clostridiaceae	1773
+16S	2591-08246-16S	ʻApapane	Maui	Leuconostocaceae	10823
+16S	2591-08246-16S	ʻApapane	Maui	Mycobacteriaceae	20
+16S	2591-08246-16S	ʻApapane	Maui	Nocardioidaceae	24
+16S	2591-08246-16S	ʻApapane	Maui	Pseudomonadaceae	119
+16S	2591-08250-16S	ʻApapane	Maui	Diplorickettsiaceae	6930
+16S	2591-08250-16S	ʻApapane	Maui	Kordiimonadaceae	491
+16S	2591-08250-16S	ʻApapane	Maui	Lactobacillaceae	16
+16S	2591-08250-16S	ʻApapane	Maui	Microbacteriaceae	22
+16S	2591-08250-16S	ʻApapane	Maui	Mycobacteriaceae	906
+16S	2591-08250-16S	ʻApapane	Maui	Propionibacteriaceae	5
+16S	2591-08250-16S	ʻApapane	Maui	Pseudohongiellaceae	110
+16S	2591-08250-16S	ʻApapane	Maui	Pseudomonadaceae	275
+16S	2591-08250-16S	ʻApapane	Maui	Pseudonocardiaceae	65
+16S	2591-08250-16S	ʻApapane	Maui	Sphingomonadaceae	1262
+16S	2591-08264-16S	ʻApapane	Maui	Bacillaceae	30
+16S	2591-08264-16S	ʻApapane	Maui	Beijerinckiaceae	507
+16S	2591-08264-16S	ʻApapane	Maui	Clostridiaceae	35
+16S	2591-08264-16S	ʻApapane	Maui	Ktedonobacteraceae	114
+16S	2591-08264-16S	ʻApapane	Maui	Leuconostocaceae	79
+16S	2591-08264-16S	ʻApapane	Maui	Moraxellaceae	2
+16S	2591-08264-16S	ʻApapane	Maui	Mycobacteriaceae	1053
+16S	2591-08264-16S	ʻApapane	Maui	Propionibacteriaceae	6
+16S	2591-08264-16S	ʻApapane	Maui	Pseudomonadaceae	256
+16S	2591-08264-16S	ʻApapane	Maui	Pseudonocardiaceae	338
+16S	2591-08264-16S	ʻApapane	Maui	Sphingomonadaceae	211
+16S	2591-08284-16S	ʻIʻiwi	Hawaii	Bacillaceae	120
+16S	2591-08284-16S	ʻIʻiwi	Hawaii	Diplorickettsiaceae	18080
+16S	2591-08284-16S	ʻIʻiwi	Hawaii	Erysipelotrichaceae	4050
+16S	2591-08284-16S	ʻIʻiwi	Hawaii	Microbacteriaceae	58
+16S	2591-08284-16S	ʻIʻiwi	Hawaii	Propionibacteriaceae	117
+16S	2591-08284-16S	ʻIʻiwi	Hawaii	Pseudomonadaceae	6335
+16S	2591-56427-16S	ʻApapane	Maui	Clostridiaceae	36540
+16S	2591-56427-16S	ʻApapane	Maui	Propionibacteriaceae	158
+16S	2591-56427-16S	ʻApapane	Maui	Pseudomonadaceae	5812
+16S	2591-56430-16S	ʻApapane	Maui	Catellicoccaceae	7
+16S	2591-56430-16S	ʻApapane	Maui	Clostridiaceae	1359
+16S	2591-56430-16S	ʻApapane	Maui	Propionibacteriaceae	25
+16S	2591-56430-16S	ʻApapane	Maui	Pseudomonadaceae	17640
+16S	2591-56430-16S	ʻApapane	Maui	Sphingomonadaceae	6893
+16S	2610-29520-16S	Warbling White-eye	Maui	Acetobacteraceae	23
+16S	2610-29520-16S	Warbling White-eye	Maui	Beijerinckiaceae	329
+16S	2610-29520-16S	Warbling White-eye	Maui	Microbacteriaceae	110
+16S	2610-29520-16S	Warbling White-eye	Maui	Micromonosporaceae	26
+16S	2610-29520-16S	Warbling White-eye	Maui	Morganellaceae	16035
+16S	2610-29520-16S	Warbling White-eye	Maui	Pseudomonadaceae	45
+16S	2610-29520-16S	Warbling White-eye	Maui	Pseudonocardiaceae	72
+16S	2610-29520-16S	Warbling White-eye	Maui	Sphingomonadaceae	19
+16S	2661-06676-16S	ʻIʻiwi	Hawaii	Bacillaceae	7208
+16S	2661-06676-16S	ʻIʻiwi	Hawaii	Erysipelatoclostridiaceae	104
+16S	2661-06676-16S	ʻIʻiwi	Hawaii	Erysipelotrichaceae	19190
+16S	2661-06676-16S	ʻIʻiwi	Hawaii	Pseudomonadaceae	29
+16S	2821-57856-16S	ʻIʻiwi	Maui	Beijerinckiaceae	5022
+16S	2821-57856-16S	ʻIʻiwi	Maui	Burkholderiaceae	449
+16S	2821-57856-16S	ʻIʻiwi	Maui	Corynebacteriaceae	615
+16S	2821-57856-16S	ʻIʻiwi	Maui	Microbacteriaceae	5089
+16S	2821-57856-16S	ʻIʻiwi	Maui	Moraxellaceae	220
+16S	2821-57856-16S	ʻIʻiwi	Maui	Propionibacteriaceae	120
+16S	2821-57856-16S	ʻIʻiwi	Maui	Pseudomonadaceae	11580
+16S	2821-57897-16S	ʻIʻiwi	Maui	Bacillaceae	5881
+16S	2821-57897-16S	ʻIʻiwi	Maui	Corynebacteriaceae	130
+16S	2821-57897-16S	ʻIʻiwi	Maui	Erysipelatoclostridiaceae	7607
+16S	2821-57897-16S	ʻIʻiwi	Maui	Ktedonobacteraceae	1586
+16S	2821-57897-16S	ʻIʻiwi	Maui	Mycobacteriaceae	300
+16S	2821-57897-16S	ʻIʻiwi	Maui	Propionibacteriaceae	148
+16S	2821-57897-16S	ʻIʻiwi	Maui	Pseudomonadaceae	2373
