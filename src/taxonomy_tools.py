@@ -14,13 +14,13 @@ DEFAULT_IDENTITY_CUTOFFS = {
 }
 
 
-def read_taxonomy_table(path):
-    """Read a reference-taxonomy TSV as a dictionary from ID to seven rank names."""
+def read_taxonomy_table(path, *, id_column="ref_id"):
+    """Read a seven-rank taxonomy TSV keyed by the given reference or query ID column."""
     taxonomy_by_id = {}
     with open(path, encoding="utf-8", newline="") as taxonomy_file:
         rows = csv.reader(taxonomy_file, delimiter="\t")
-        if next(rows, None) != ["ref_id", *RANKS]:
-            raise ValueError(f"{path}: expected the reference taxonomy header")
+        if next(rows, None) != [id_column, *RANKS]:
+            raise ValueError(f"{path}: expected {id_column} followed by the seven taxonomy ranks")
         for row in rows:
             if len(row) != 1 + len(RANKS):
                 raise ValueError(f"{path}, line {rows.line_num}: expected an ID and seven names")
