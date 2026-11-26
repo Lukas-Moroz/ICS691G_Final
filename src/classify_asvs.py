@@ -4,6 +4,7 @@
 import argparse
 import csv
 import fcntl
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 from time import perf_counter
@@ -53,9 +54,12 @@ class ReferenceLibrary:
 
     records: list
     taxonomy_by_id: dict
+    score_sequences: list
+    score_only: Callable
+    encode_query: Callable
 
 
-def load_reference_library(fasta_path, taxonomy_path):
+def load_reference_library(fasta_path, taxonomy_path, fast=False):
     """Read and validate the two reference files before any queries are scored."""
     records = read_fasta(fasta_path)
     taxonomy_by_id = read_taxonomy_table(taxonomy_path)
@@ -69,23 +73,41 @@ def load_reference_library(fasta_path, taxonomy_path):
         raise ValueError("References missing taxonomy rows (first 5): " + ", ".join(missing_ids))
     if not records:
         raise ValueError("The reference FASTA is empty")
-    return ReferenceLibrary(records, taxonomy_by_id)
+    return prepare_reference_library(records, taxonomy_by_id, fast)
+
+
+def prepare_reference_library(records, taxonomy_by_id, fast):
+    """Prepare reference sequences once for the selected score-only engine."""
+    score_sequences = []
+    if fast:
+        from smith_waterman_fast import best_score_only_fast, encode_sequence
+
+        for reference_id, sequence in records:
+            score_sequences.append(encode_sequence(sequence))
+        return ReferenceLibrary(records, taxonomy_by_id, score_sequences, best_score_only_fast, encode_sequence)
+
+    for reference_id, sequence in records:
+        score_sequences.append(sequence)
+    return ReferenceLibrary(records, taxonomy_by_id, score_sequences, best_score_only, str)
 
 
 def find_best_hits(query, library, settings):
     """Return the best score, tied reference positions, and first hit's query strand."""
-    reverse_query = None
+    score_query = library.encode_query(query)
+    reverse_query = reverse_score_query = None
     if settings.both_strands:
         reverse_query = reverse_complement(query)
+        reverse_score_query = library.encode_query(reverse_query)
 
+    scoring = settings.scoring
     best_score = -1
     best_strand = "+"
     tied_positions = []
-    for position, (reference_id, sequence) in enumerate(library.records):
-        score = best_score_only(query, sequence, *settings.scoring)
+    for position, sequence in enumerate(library.score_sequences):
+        score = library.score_only(score_query, sequence, *scoring)
         strand = "+"
-        if reverse_query is not None:
-            reverse_score = best_score_only(reverse_query, sequence, *settings.scoring)
+        if reverse_score_query is not None:
+            reverse_score = library.score_only(reverse_score_query, sequence, *scoring)
             if reverse_score > score:
                 score = reverse_score
                 strand = "-"
@@ -192,12 +214,10 @@ def main():
     try:
         if args.limit is not None and args.limit < 0:
             raise ValueError("Limit must be zero or greater")
-        if args.fast:
-            raise ValueError("Fast scoring is not available yet")
         settings = ClassifierSettings(args.match, args.mismatch, args.gap, args.min_coverage, args.both_strands)
-        library = load_reference_library(args.reference_fasta, args.reference_taxonomy)
+        library = load_reference_library(args.reference_fasta, args.reference_taxonomy, args.fast)
         classify_asvs(read_fasta(args.asvs), library, args.output, settings, args.limit)
-    except (OSError, ValueError) as error:
+    except (ImportError, OSError, ValueError) as error:
         parser.error(str(error))
 
 
