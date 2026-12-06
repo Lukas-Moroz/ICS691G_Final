@@ -79,12 +79,13 @@ def md5_of_file(path):
 
 
 def download_file(url, destination, expected_md5):
-    """Download a file unless a correct copy is already there. Tries 3 times."""
+    """Download a file unless a correct copy is already there. Tries 5 times, 30 s apart
+    (ENA sometimes refuses connections or cuts a download short when busy)."""
     if destination.exists() and md5_of_file(destination) == expected_md5:
         return "skipped"
     destination.parent.mkdir(parents=True, exist_ok=True)
     temporary = destination.with_name(destination.name + ".part")
-    for attempt in range(3):
+    for attempt in range(5):
         try:
             with urllib.request.urlopen(url, timeout=300, context=SSL_SETTINGS) as response:
                 with open(temporary, "wb") as file:
@@ -95,10 +96,11 @@ def download_file(url, destination, expected_md5):
                         file.write(chunk)
         except OSError as error:
             print("  download failed, trying again:", error)
-            time.sleep(5)
+            time.sleep(30)
             continue
         if md5_of_file(temporary) == expected_md5:
             temporary.rename(destination)  # only a checked file gets the real name
             return "downloaded"
         print("  damaged download, trying again")
+        time.sleep(30)
     raise RuntimeError("Could not download " + url)

@@ -43,8 +43,12 @@ The DB4Q2 "restricted" set keeps only 17% of the references (cut with a differen
 primer), so the full set is used.
 
 ## Known gaps
-- ITS2 sample `2280-09047-16S` (run SRR29829902): ENA serves a folder page instead of
-  the read 2 file, so this sample has no ITS2 data.
+- ENA cannot serve a few read files: their address now leads to a folder (HTTP 301).
+  A check of the study's files on 2026-12-06 found 8 such runs across all three markers,
+  e.g. SRR29829902 (ITS2, `2280-09047-16S`), which was missing at the checkpoint.
+  Step 05 fetches these runs from NCBI with the SRA Toolkit (`fasterq-dump`): the same
+  reads and quality scores (checked on SRR29808597 against the ENA copy from 2026-11-25),
+  only the read names differ. Its log lists them as "fetched from NCBI instead of ENA".
 
 ## Practical limits on the laptop
 - ENA sends about 0.2 MB/s per file; step 5 downloads 8 files at once (~1.1 MB/s).

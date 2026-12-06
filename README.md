@@ -19,93 +19,77 @@ The mid-term checkpoint (40 birds) is in [results/checkpoint/](results/checkpoin
 | 01–02 | `01_download_metadata.py`, `02_build_bird_table.py` | sample records → `birds.tsv` (358 study birds), `runs.tsv` |
 | 03–04 | `03_download_references.py`, `04_prepare_references.py` | BOLD, DB4Q2 and SILVA in one simple format |
 | 05–07 | `05_download_reads.py`, `06_trim_primers.py`, `07_make_asvs.R` | reads → primer trimming → DADA2 ASVs |
-| 08 | `08_classify_asvs.py` (+ `koa_classify.slurm`) | Smith–Waterman: every ASV against its whole reference library |
+| 08 | `08_classify_asvs.py` | Smith–Waterman: every ASV against its whole reference library |
 | 09 | `09_tune_scoring.py` | Week 12: compare match/mismatch/gap scores on held-out references |
 | 10 | `10_compare_birds.py` | bird profiles, Jaccard distances, PERMANOVA (plain and controlled), figures 1–4 |
 | 11 | `11_compare_to_paper.py` | my results vs. every number the paper reports, figure 5 |
 | 12 | `12_white_eye_overlap.py` | optional: native species vs. Warbling White-eyes on the same island, figure 6 |
+| Koa | `koa_run.slurm`, `koa_classify.slurm`, `koa_full_run.sh` | run any step as a job; step 08 as 20 jobs; the whole final run as one chain |
 
-## Setup
+## Running on Koa
 
-```
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-Rscript -e 'install.packages("BiocManager"); BiocManager::install("dada2")'
-.venv/bin/python -m unittest discover -s tests -v
-```
+Everything runs as Slurm jobs on the `ics691g` class partition, from
+`/mnt/lustre/koa/scratch/lmoroz/ICS691G_Final`. Koa's software modules exist only on the
+compute nodes, so even setup is a job. [koa_run.slurm](scripts/koa_run.slurm) runs any one
+step; Python steps use `.venv`, and R steps use Koa's Bioconductor module (DADA2 1.24).
 
-The project folder is in iCloud-synced `~/Documents`, and the disk is nearly full, so macOS
-offloads files (including parts of `.venv`) and scripts then stall. Before the big run,
-move the data out of iCloud:
+**Once: copy the code and prepare the inputs** (about 5 minutes).
 
 ```
-mv data ~/ics691g_data && ln -s ~/ics691g_data data
-```
+# Laptop
+rsync -a --exclude __pycache__ README.md requirements.txt scripts config tests docs results \
+      koa:/mnt/lustre/koa/scratch/lmoroz/ICS691G_Final/
 
-## Final run (all 358 birds)
-
-Steps 01–04 are done already (`data/processed/birds.tsv`, `data/reference/`).
-
-**1. Reads and ASVs (laptop, about 3 h of downloading plus about 1 h of DADA2 per marker).**
-Re-running step 07 replaces the 40-bird ASVs and deletes their old classifications.
-
-```
-for m in COI ITS2 16S; do
-  .venv/bin/python scripts/05_download_reads.py --marker $m     # no --subset = all birds
-  .venv/bin/python scripts/06_trim_primers.py --marker $m
-  Rscript scripts/07_make_asvs.R $m
-done
-```
-
-**2. Smith–Waterman classification on Koa.** Each ASV is compared with its whole reference
-library: about 9 s (COI), 8 s (ITS2) or 6 s (16S) per ASV on the laptop. The paper found about
-1,800 COI, 1,200 ITS2 and 21,000 16S ASVs (~42 h on the laptop), so each marker is split into
-20 Koa jobs that run at the same time. Step 08 uses match 1, mismatch −3 and gap −5.
-Week 12's test (`results/week12/`) ranked these first for all three markers: they named 2–3
-more held-out genera of 300 than the checkpoint's 2/−3/−5, with no more wrong genera.
-
-```
-# Laptop: copy the code, the ASVs and the references to Koa scratch (-R keeps the folder layout)
-KOA=koa.its.hawaii.edu:/mnt/lustre/koa/scratch/lmoroz/ICS691G_Final
-rsync -aR scripts requirements.txt data/processed/COI data/processed/ITS2 data/processed/16S \
-      data/reference/COI data/reference/ITS2 data/reference/16S $KOA/
-
-# Koa, once: make the Python environment
-ssh koa.its.hawaii.edu
+# Koa
 cd /mnt/lustre/koa/scratch/lmoroz/ICS691G_Final
-module avail lang/Python      # pick a Python 3.11+ module, write its name in place of
-                              # PYTHON_MODULE in scripts/koa_classify.slurm, then load it:
-module load <that module>
-python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
-mkdir -p data/logs results
-
-# Koa: 20 jobs per marker; merge each marker once its 20 jobs are done (squeue -u $USER is empty)
-sbatch scripts/koa_classify.slurm COI
-sbatch scripts/koa_classify.slurm ITS2
-sbatch scripts/koa_classify.slurm 16S
-.venv/bin/python scripts/08_classify_asvs.py --marker COI --merge
-.venv/bin/python scripts/08_classify_asvs.py --marker ITS2 --merge
-.venv/bin/python scripts/08_classify_asvs.py --marker 16S --merge
-exit
-
-# Laptop: fetch the classifications and the per-job benchmark lines
-for m in COI ITS2 16S; do rsync -a $KOA/data/processed/$m/classifications.tsv data/processed/$m/; done
-rsync -a $KOA/results/benchmark.tsv results/benchmark_koa.tsv   # keeps the laptop benchmarks
+mkdir -p data/logs
+sbatch scripts/koa_run.slurm setup                                   # .venv from requirements.txt
+sbatch scripts/koa_run.slurm python -m unittest discover -s tests
+sbatch scripts/koa_run.slurm python scripts/01_download_metadata.py  # run list + sample records
+sbatch scripts/koa_run.slurm python scripts/02_build_bird_table.py   # birds.tsv, runs.tsv
+sbatch scripts/koa_run.slurm python scripts/03_download_references.py   # BOLD, DB4Q2, SILVA
+sbatch scripts/koa_run.slurm python scripts/04_prepare_references.py    # one format for all three
 ```
 
-If `--merge` says ASVs are missing, a job was stopped and not re-queued: `grep -L "'part'" data/logs/sw_classify-*`
-lists logs without a final benchmark line; re-send that part with `sbatch --array=<part> scripts/koa_classify.slurm <MARKER>`.
-For other scores, add `--match/--mismatch/--gap` to the last line of `koa_classify.slurm`.
-Without Koa, the same step runs on the laptop: `.venv/bin/python scripts/08_classify_asvs.py --marker 16S`.
+Wait for each job to finish before the next (`squeue -u $USER`), or chain them with
+`--dependency=afterok:<job number>`.
 
-**3. Comparisons and figures (minutes).** These write to `results/final/`.
+**The final run.** [koa_full_run.sh](scripts/koa_full_run.sh) submits every remaining step
+as a chain of jobs, each starting when the one it needs is done: reads → primer trimming →
+DADA2 ASVs → Smith–Waterman (20 jobs per marker, at most 4 at once) → merge → comparisons.
+The `test` version runs the same chain on the 40 checkpoint birds and the 40 most common
+ASVs per marker, into `results/test/`.
 
 ```
-.venv/bin/python scripts/10_compare_birds.py           # profiles at family level
-.venv/bin/python scripts/11_compare_to_paper.py
-.venv/bin/python scripts/12_white_eye_overlap.py
-.venv/bin/python scripts/10_compare_birds.py --rank genus --out results/final/genus   # same tests at genus level
+bash scripts/koa_full_run.sh test     # about 30 minutes
+bash scripts/koa_full_run.sh          # the final run, into results/final/
 ```
+
+Step 08 uses match 1, mismatch −3 and gap −5. Week 12's test (`results/week12/`) ranked
+these first for all three markers: they named 2–3 more held-out genera of 300 than the
+checkpoint's 2/−3/−5, with no more wrong genera.
+
+**Fetch the results** to the laptop:
+
+```
+rsync -a koa:/mnt/lustre/koa/scratch/lmoroz/ICS691G_Final/results/ results/
+```
+
+**If a job fails**, Koa cancels the jobs that were waiting for it (`sacct -X` shows which
+step failed). Read its log in `data/logs/`, fix the problem, and submit the failed step and
+the ones after it by hand. Do not re-run `koa_full_run.sh`: step 07 would
+make new ASVs and throw away the finished Smith–Waterman results. For example:
+
+```
+sbatch scripts/koa_run.slurm python scripts/05_download_reads.py --marker 16S   # finished files are kept
+sbatch --array=7 scripts/koa_classify.slurm 16S                                 # re-send one Smith–Waterman part
+sbatch scripts/koa_run.slurm python scripts/08_classify_asvs.py --marker 16S --merge
+sbatch scripts/koa_run.slurm python scripts/10_compare_birds.py                 # then 11, 12
+```
+
+**Without Koa**, run the same Python and R commands directly, e.g.
+`.venv/bin/python scripts/08_classify_asvs.py --marker 16S` (about 35 h on the laptop for 16S;
+a stopped run picks up where it left off).
 
 ## Outputs in `results/final/`
 
@@ -119,4 +103,4 @@ Without Koa, the same step runs on the laptop: `.venv/bin/python scripts/08_clas
 | `figure4_pcoa_by_island.png` | PCoA of the birds, one panel per island |
 | `paper_comparison.tsv`, `figure5_paper_comparison.png` | ASV counts, naming depth, main taxa and R² vs. Costantini et al. 2024 |
 | `white_eye_overlap.tsv`, `figure6_white_eye_overlap.png` | white-eyes vs. each native species on the same island |
-| `../benchmark.tsv`, `../benchmark_koa.tsv` | ASVs, letters, runtime and peak memory of every step 08 run (laptop, and one line per Koa job) |
+| `../benchmark.tsv` | ASVs, letters, runtime and peak memory of every step 08 run (the checkpoint's laptop runs, then one line per Koa job) |
