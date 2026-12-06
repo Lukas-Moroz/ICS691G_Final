@@ -1,0 +1,6 @@
+match	mismatch	gap	queries	references	genus_correct	genus_wrong	genus_unassigned	top_hit_right_genus	correct_at_2pct	correct_at_5pct	correct_at_10pct	percent_correct
+1	-3	-5	300	3647	62	1	237	282	60	2	0	20.7
+2	-3	-5	300	3647	62	1	237	280	61	1	0	20.7
+1	-1	-2	300	3647	60	1	239	279	60	0	0	20.0
+2	-1	-2	300	3647	59	0	241	280	59	0	0	19.7
+5	-4	-8	300	3647	59	1	240	280	59	0	0	19.7

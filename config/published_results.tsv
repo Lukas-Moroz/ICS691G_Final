@@ -1,0 +1,24 @@
+marker	measure	item	published	note
+COI	asv_count	all	1825	Results 3.1
+COI	percent_asvs_named_to	family	<50	'less than half were classified beyond Order level' (Results 3.1)
+COI	percent_of_birds	order:Lepidoptera	83	Results 3.1
+COI	percent_of_birds	order:Araneae	65	Results 3.1
+COI	percent_of_birds	order:Hemiptera	53	Results 3.1
+COI	percent_of_birds	order:Diptera	43	Results 3.1
+COI	permanova_R2	island	0.23	'sampling location', Jaccard on ASVs (Results 3.1)
+COI	permanova_R2	foraging_guild	0.02	Results 3.1
+ITS2	asv_count	all	1187	Results 3.1
+ITS2	percent_reads_named_to	genus	almost all	'Almost all of the reads were classified to at least the Genus level' (Results 3.1)
+ITS2	percent_asvs_named_to	species	20.8	paper does not say if this is ASVs or reads (Results 3.1)
+ITS2	percent_of_birds	genus:Metrosideros	80	Results 3.1
+ITS2	percent_of_birds	genus:Vaccinium	34	Results 3.1
+ITS2	permanova_R2	island	0.28	'sampling location', Jaccard on ASVs (Results 3.1)
+ITS2	permanova_R2	foraging_guild	0.03	Results 3.1
+16S	asv_count	all	20875	after removing chloroplast, mitochondria and Archaea (Results 3.2)
+16S	percent_asvs_named_to	family	94	Results 3.2
+16S	percent_asvs_named_to	species	45.8	Results 3.2
+16S	mean_percent_reads	phylum:Proteobacteria	37	Results 3.2
+16S	mean_percent_reads	phylum:Firmicutes	29	Results 3.2
+16S	mean_percent_reads	phylum:Actinobacteriota	26	the paper says Actinobacteria; SILVA 138 calls the phylum Actinobacteriota (Results 3.2)
+16S	permanova_R2	island	0.18	'sampling location', several distance measures incl. UniFrac (Results 3.4)
+16S	permanova_R2	foraging_guild	0.015	Results 3.4
