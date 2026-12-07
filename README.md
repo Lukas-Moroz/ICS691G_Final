@@ -87,6 +87,15 @@ sbatch scripts/koa_run.slurm python scripts/08_classify_asvs.py --marker 16S --m
 sbatch scripts/koa_run.slurm python scripts/10_compare_birds.py                 # then 11, 12
 ```
 
+**To finish faster**, send a Smith–Waterman array to `kill-shared` (Koa's free-for-all
+partition, with newer and idle nodes) and let all 20 parts run at once. Koa may stop
+(preempt) a part there; `--requeue` puts it back in the queue and it carries on where it
+stopped. The final 16S run went from about 5.5 h on the class nodes to about 1 h this way.
+
+```
+sbatch -p kill-shared -A uh --requeue --array=0-19 scripts/koa_classify.slurm 16S
+```
+
 **Without Koa**, run the same Python and R commands directly, e.g.
 `.venv/bin/python scripts/08_classify_asvs.py --marker 16S` (about 35 h on the laptop for 16S;
 a stopped run picks up where it left off).

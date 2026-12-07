@@ -9,6 +9,8 @@
 #
 # A stopped job can be sent again; finished ASVs are kept. To re-send only part 7:
 #   sbatch --array=7 scripts/koa_classify.slurm 16S
+# Faster: all 20 parts at once on the shared nodes. A stopped part is put back in the queue.
+#   sbatch -p kill-shared -A uh --requeue --array=0-19 scripts/koa_classify.slurm 16S
 # Memory: the largest library (COI) used 1.3 GB on the laptop, so 8 GB leaves room.
 
 #SBATCH --job-name=sw_classify

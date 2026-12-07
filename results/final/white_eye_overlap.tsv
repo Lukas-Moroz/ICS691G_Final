@@ -1,0 +1,57 @@
+marker	island	native_species	white_eyes	native_birds	distance_to_white_eyes	distance_within_species	shared_taxa_percent	R2	p_value
+COI	Kauai	Kauaʻi ʻAmakihi	16	14	0.949	0.879	33.3	0.1159	0.001
+COI	Kauai	ʻAkekeʻe	16	9	0.864	0.781	46.7	0.0818	0.002
+COI	Kauai	ʻAkikiki	16	18	0.906	0.819	63.3	0.1019	0.001
+COI	Kauai	ʻAnianiau	16	26	0.858	0.764	70.0	0.0758	0.001
+COI	Kauai	ʻApapane	16	8	0.888	0.79	56.7	0.1019	0.002
+COI	Kauai	ʻIʻiwi	16	3	0.847	0.804	40.0	0.0606	0.317
+COI	Oahu	Oʻahu ʻAmakihi	6	4	0.982	0.947	36.4	0.1959	0.018
+COI	Maui	Hawaiʻi ʻAmakihi	8	20	0.861	0.758	68.8	0.0991	0.001
+COI	Maui	Maui ʻAlauahio	8	18	0.854	0.771	78.1	0.0873	0.002
+COI	Maui	ʻApapane	8	15	0.89	0.837	53.1	0.0952	0.002
+COI	Maui	ʻIʻiwi	8	7	0.868	0.852	46.9	0.0939	0.091
+COI	Hawaii	Hawaiʻi ʻAmakihi	10	28	0.933	0.899	69.0	0.0487	0.015
+COI	Hawaii	Hawaiʻi ʻĀkepa	10	15	0.93	0.701	41.4	0.1678	0.001
+COI	Hawaii	Palila	10	7	0.959	0.84	27.6	0.1421	0.001
+COI	Hawaii	ʻAkiapōlāʻau	10	6	0.953	0.667	17.2	0.209	0.001
+COI	Hawaii	ʻAlawī	10	16	0.927	0.763	48.3	0.1327	0.001
+COI	Hawaii	ʻApapane	10	24	0.912	0.875	69.0	0.0467	0.021
+COI	Hawaii	ʻIʻiwi	10	25	0.927	0.894	58.6	0.0489	0.01
+ITS2	Kauai	Kauaʻi ʻAmakihi	17	14	0.601	0.623	71.4	0.029	0.504
+ITS2	Kauai	ʻAkekeʻe	17	9	0.746	0.534	35.7	0.243	0.001
+ITS2	Kauai	ʻAkikiki	17	20	0.822	0.721	78.6	0.2172	0.001
+ITS2	Kauai	ʻAnianiau	17	28	0.603	0.513	64.3	0.0997	0.002
+ITS2	Kauai	ʻApapane	17	9	0.647	0.642	50.0	0.0857	0.04
+ITS2	Kauai	ʻIʻiwi	17	3	0.549	0.167	28.6	0.1066	0.058
+ITS2	Oahu	Oʻahu ʻAmakihi	5	5	0.805	0.77	58.3	0.2282	0.056
+ITS2	Maui	Hawaiʻi ʻAmakihi	8	21	0.637	0.555	77.8	0.0489	0.217
+ITS2	Maui	Kiwikiu	8	3	0.83	0.667	16.7	0.21	0.007
+ITS2	Maui	Maui ʻAlauahio	8	18	0.77	0.782	66.7	0.0507	0.195
+ITS2	Maui	ʻApapane	8	17	0.749	0.665	66.7	0.1038	0.008
+ITS2	Maui	ʻIʻiwi	8	7	0.666	0.6	55.6	0.0815	0.275
+ITS2	Hawaii	Hawaiʻi ʻAmakihi	12	29	0.771	0.771	72.2	0.0121	0.929
+ITS2	Hawaii	Hawaiʻi ʻĀkepa	12	17	0.727	0.638	38.9	0.0546	0.152
+ITS2	Hawaii	Palila	12	8	0.814	0.679	61.1	0.1341	0.013
+ITS2	Hawaii	ʻAkiapōlāʻau	12	8	0.784	0.648	27.8	0.0995	0.033
+ITS2	Hawaii	ʻAlawī	12	16	0.748	0.689	44.4	0.0386	0.392
+ITS2	Hawaii	ʻApapane	12	26	0.719	0.599	55.6	0.0513	0.047
+ITS2	Hawaii	ʻIʻiwi	12	27	0.735	0.587	44.4	0.0708	0.011
+16S	Kauai	Kauaʻi ʻAmakihi	17	16	0.802	0.694	78.6	0.0952	0.001
+16S	Kauai	ʻAkekeʻe	17	9	0.845	0.817	79.3	0.0791	0.005
+16S	Kauai	ʻAkikiki	17	20	0.8	0.702	85.7	0.0893	0.001
+16S	Kauai	ʻAnianiau	17	28	0.781	0.75	85.7	0.034	0.034
+16S	Kauai	ʻApapane	17	9	0.788	0.703	82.9	0.0815	0.002
+16S	Kauai	ʻIʻiwi	17	5	0.804	0.829	55.7	0.044	0.623
+16S	Oahu	Oʻahu ʻAmakihi	6	5	0.848	0.861	40.9	0.121	0.215
+16S	Maui	Hawaiʻi ʻAmakihi	8	21	0.804	0.822	88.6	0.0388	0.282
+16S	Maui	Kiwikiu	8	5	0.88	0.803	27.8	0.1813	0.003
+16S	Maui	Maui ʻAlauahio	8	20	0.817	0.764	75.9	0.0841	0.001
+16S	Maui	ʻApapane	8	17	0.827	0.765	93.7	0.1003	0.002
+16S	Maui	ʻIʻiwi	8	8	0.787	0.738	74.7	0.1066	0.008
+16S	Hawaii	Hawaiʻi ʻAmakihi	12	29	0.764	0.748	91.1	0.0309	0.105
+16S	Hawaii	Hawaiʻi ʻĀkepa	12	18	0.837	0.809	63.4	0.0848	0.001
+16S	Hawaii	Palila	12	9	0.783	0.696	76.4	0.1015	0.012
+16S	Hawaii	ʻAkiapōlāʻau	12	13	0.853	0.815	61.8	0.1071	0.001
+16S	Hawaii	ʻAlawī	12	20	0.816	0.77	65.9	0.0811	0.001
+16S	Hawaii	ʻApapane	12	26	0.785	0.748	73.2	0.0537	0.002
+16S	Hawaii	ʻIʻiwi	12	27	0.782	0.725	78.0	0.0631	0.001

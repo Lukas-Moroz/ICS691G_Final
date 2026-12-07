@@ -1,0 +1,10 @@
+marker	factor	rank	birds	groups	R2	pseudo_F	p_value	controlled_for	p_controlled	birds_shuffled_when_controlled	mean_within	mean_between
+COI	island	family	312	4	0.0441	4.74	0.001	species	0.001	170	0.888	0.905
+COI	foraging_guild	family	312	4	0.0395	4.222	0.001	island	0.001	302	0.887	0.905
+COI	native_status	family	312	2	0.0194	6.143	0.001	island	0.001	312	0.889	0.928
+ITS2	island	family	337	4	0.1123	14.049	0.001	species	0.001	181	0.716	0.78
+ITS2	foraging_guild	family	337	4	0.0629	7.447	0.001	island	0.001	327	0.737	0.768
+ITS2	native_status	family	337	2	0.0133	4.528	0.001	island	0.001	337	0.745	0.795
+16S	island	family	358	4	0.0273	3.31	0.001	species	0.001	185	0.79	0.807
+16S	foraging_guild	family	358	4	0.0323	3.94	0.001	island	0.001	347	0.793	0.805
+16S	native_status	family	358	2	0.0099	3.565	0.001	island	0.001	358	0.797	0.813
